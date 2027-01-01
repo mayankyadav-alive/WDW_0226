@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopKart — Online Shopping</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-top">
+      <a href="#top" class="logo">
+        <img src="images/logo.png" alt="ShopKart Logo" />
+      </a>
+
+      <div class="location">
+        <span class="small-text">Deliver to</span>
+        <strong>New Delhi 110001</strong>
+      </div>
+
+      <form class="search-box" action="#products" method="get">
+        <input type="text" name="q" placeholder="Search for products, brands and more..." />
+        <button type="submit">Search</button>
+      </form>
+
+      <div class="header-links">
+        <a href="#account" class="header-link">
+          <span class="small-text">Hello, Sign in</span>
+          <strong>Account</strong>
+        </a>
+        <a href="#orders" class="header-link">
+          <span class="small-text">Returns</span>
+          <strong>&amp; Orders</strong>
+        </a>
+        <a href="#cart" class="cart-btn">Cart (3)</a>
+      </div>
+    </div>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+      <div class="container nav-list">
+        <a href="#deals">Today's Deals</a>
+        <a href="#mobiles">Mobiles</a>
+        <a href="#electronics">Electronics</a>
+        <a href="#fashion">Fashion</a>
+        <a href="#home-kitchen">Home &amp; Kitchen</a>
+        <a href="#appliances">Appliances</a>
+        <a href="#bestsellers">Best Sellers</a>
+        <a href="#footer">Customer Service</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section class="hero">
+    <div class="container hero-box">
+      <div class="hero-left">
+        <p class="hero-tag">MEGA FESTIVE SALE — UP TO 70% OFF</p>
+        <h1>Upgrade Your Tech, Style &amp; Everyday Essentials</h1>
+        <p class="hero-desc">
+          Extra 10% instant bank discount, no-cost EMI, and next-day delivery on top-rated brands.
+        </p>
+        <div class="hero-buttons">
+          <a href="#products" class="btn btn-orange">Shop Top Deals</a>
+          <a href="#categories" class="btn btn-white-outline">Browse Categories</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="offer-box">
+          <strong>Smartphones</strong>
+          <span>Starting &#8377;8,999</span>
+        </div>
+        <div class="offer-box">
+          <strong>Laptops &amp; Audio</strong>
+          <span>Min. 40% Off</span>
+        </div>
+        <div class="offer-box">
+          <strong>Home Appliances</strong>
+          <span>Exchange Bonus</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY BAR -->
+  <section id="categories" class="category-bar">
+    <div class="container category-list">
+      <a href="#mobiles" class="cat-item">Mobiles</a>
+      <a href="#electronics" class="cat-item">Laptops</a>
+      <a href="#fashion" class="cat-item">Fashion</a>
+      <a href="#home-kitchen" class="cat-item">Home &amp; Kitchen</a>
+      <a href="#appliances" class="cat-item">TVs &amp; Appliances</a>
+      <a href="#electronics" class="cat-item">Headphones</a>
+      <a href="#bestsellers" class="cat-item">Smartwatches</a>
+      <a href="#bestsellers" class="cat-item">Furniture</a>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="container main-section">
+
+    <!-- 4-CARD COLLECTION ROW -->
+    <section id="deals" class="collection-row">
+      <div class="collection-card">
+        <h2>Revamp your home in style</h2>
+        <div class="mini-grid">
+          <a href="#home-kitchen" class="mini-item">
+            <img src="images/cushions.png" alt="Cushion covers" />
+            <span>Cushion covers</span>
+          </a>
+          <a href="#home-kitchen" class="mini-item">
+            <img src="images/lighting.png" alt="Home lighting" />
+            <span>Home lighting</span>
+          </a>
+          <a href="#home-kitchen" class="mini-item">
+            <img src="images/storage.png" alt="Home storage" />
+            <span>Home storage</span>
+          </a>
+          <a href="#home-kitchen" class="mini-item">
+            <img src="images/decor.png" alt="Wall decor" />
+            <span>Wall decor</span>
+          </a>
+        </div>
+        <a href="#products" class="text-link">Explore all</a>
+      </div>
+
+      <div class="collection-card">
+        <h2>Top picks in electronics</h2>
+        <div class="mini-grid">
+          <a href="#electronics" class="mini-item">
+            <img src="images/headphones.png" alt="Headphones" />
+            <span>Headphones</span>
+          </a>
+          <a href="#bestsellers" class="mini-item">
+            <img src="images/smartwatch.png" alt="Smartwatches" />
+            <span>Smartwatches</span>
+          </a>
+          <a href="#electronics" class="mini-item">
+            <img src="images/tablet.png" alt="Tablets" />
+            <span>Tablets</span>
+          </a>
+          <a href="#electronics" class="mini-item">
+            <img src="images/camera.png" alt="Cameras" />
+            <span>Cameras</span>
+          </a>
+        </div>
+        <a href="#products" class="text-link">See all offers</a>
+      </div>
+
+      <div class="collection-card">
+        <h2>Trending fashion styles</h2>
+        <div class="mini-grid">
+          <a href="#fashion" class="mini-item">
+            <img src="images/shoes.png" alt="Sneakers" />
+            <span>Sneakers</span>
+          </a>
+          <a href="#fashion" class="mini-item">
+            <img src="images/jacket.png" alt="Winter jackets" />
+            <span>Winter jackets</span>
+          </a>
+          <a href="#fashion" class="mini-item">
+            <img src="images/backpack.png" alt="Backpacks" />
+            <span>Backpacks</span>
+          </a>
+          <a href="#bestsellers" class="mini-item">
+            <img src="images/smartwatch.png" alt="Watches" />
+            <span>Watches</span>
+          </a>
+        </div>
+        <a href="#products" class="text-link">Shop fashion</a>
+      </div>
+
+      <div class="collection-card">
+        <h2>Sign in for the best experience</h2>
+        <p class="muted-text">
+          Track orders, save wishlists, and unlock member-only lightning deals.
+        </p>
+        <a href="#account" class="btn btn-orange full-btn">Sign in securely</a>
+        <ul class="perks-list">
+          <li>&#10003; Free Next-Day Delivery</li>
+          <li>&#10003; 7-Day Easy Replacement</li>
+          <li>&#10003; 100% Buyer Protection</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section id="products" class="products-section">
+      <div class="section-title">
+        <h2>Today's Top Deals</h2>
+        <a href="#bestsellers" class="text-link">View All Deals &rarr;</a>
+      </div>
+
+      <div class="product-list">
+        <!-- Product 1 -->
+        <div class="product-card" id="mobiles">
+          <span class="badge">28% OFF</span>
+          <img src="images/smartphone.png" alt="AeroPhone X5 5G Smartphone" class="product-img" />
+          <div class="product-body">
+            <span class="assured">ShopKart Assured</span>
+            <h3>AeroPhone X5 5G (8GB RAM, 256GB Storage)</h3>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>(4,812)</span></p>
+            <p class="price">&#8377;24,999 <span class="old-price">&#8377;34,999</span></p>
+            <p class="delivery">FREE Delivery by Tomorrow</p>
+            <a href="#cart" class="btn btn-yellow full-btn">Add to Cart</a>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" id="electronics">
+          <span class="badge">45% OFF</span>
+          <img src="images/headphones.png" alt="SonicPro Wireless ANC Headphones" class="product-img" />
+          <div class="product-body">
+            <span class="assured">ShopKart Assured</span>
+            <h3>SonicPro Wireless ANC Headphones (50Hr Battery)</h3>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(2,190)</span></p>
+            <p class="price">&#8377;4,399 <span class="old-price">&#8377;7,999</span></p>
+            <p class="delivery">FREE Delivery by Tomorrow</p>
+            <a href="#cart" class="btn btn-yellow full-btn">Add to Cart</a>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <span class="badge">32% OFF</span>
+          <img src="images/laptop.png" alt="SwiftBook Air 14 Laptop" class="product-img" />
+          <div class="product-body">
+            <span class="assured">ShopKart Assured</span>
+            <h3>SwiftBook Air 14" FHD Laptop (16GB / 512GB SSD)</h3>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>(1,340)</span></p>
+            <p class="price">&#8377;49,990 <span class="old-price">&#8377;73,500</span></p>
+            <p class="delivery">No-Cost EMI from &#8377;4,166/mo</p>
+            <a href="#cart" class="btn btn-yellow full-btn">Add to Cart</a>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" id="fashion">
+          <span class="badge">55% OFF</span>
+          <img src="images/shoes.png" alt="StrideMax Running Shoes" class="product-img" />
+          <div class="product-body">
+            <span class="assured">ShopKart Assured</span>
+            <h3>StrideMax Breathable Mesh Running Shoes</h3>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>(6,420)</span></p>
+            <p class="price">&#8377;1,799 <span class="old-price">&#8377;3,999</span></p>
+            <p class="delivery">FREE Delivery &amp; Easy Returns</p>
+            <a href="#cart" class="btn btn-yellow full-btn">Add to Cart</a>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card" id="appliances">
+          <span class="badge">38% OFF</span>
+          <img src="images/smart-tv.png" alt="VisionMax 55-inch 4K Smart TV" class="product-img" />
+          <div class="product-body">
+            <span class="assured">ShopKart Assured</span>
+            <h3>VisionMax 55" 4K Ultra HD Smart LED TV</h3>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(3,105)</span></p>
+            <p class="price">&#8377;32,999 <span class="old-price">&#8377;52,999</span></p>
+            <p class="delivery">Free Scheduled Installation</p>
+            <a href="#cart" class="btn btn-yellow full-btn">Add to Cart</a>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card" id="home-kitchen">
+          <span class="badge">40% OFF</span>
+          <img src="images/air-fryer.png" alt="ChefMate Digital Air Fryer 5L" class="product-img" />
+          <div class="product-body">
+            <span class="assured">ShopKart Assured</span>
+            <h3>ChefMate 5L Digital Air Fryer (8 Presets)</h3>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>(1,980)</span></p>
+            <p class="price">&#8377;3,599 <span class="old-price">&#8377;5,999</span></p>
+            <p class="delivery">FREE Delivery by Tomorrow</p>
+            <a href="#cart" class="btn btn-yellow full-btn">Add to Cart</a>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card" id="bestsellers">
+          <span class="badge">50% OFF</span>
+          <img src="images/smartwatch.png" alt="PulseFit AMOLED Smartwatch" class="product-img" />
+          <div class="product-body">
+            <span class="assured">ShopKart Assured</span>
+            <h3>PulseFit AMOLED Calling Smartwatch with GPS</h3>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9734; <span>(5,230)</span></p>
+            <p class="price">&#8377;2,499 <span class="old-price">&#8377;4,999</span></p>
+            <p class="delivery">FREE Delivery by Tomorrow</p>
+            <a href="#cart" class="btn btn-yellow full-btn">Add to Cart</a>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card">
+          <span class="badge">35% OFF</span>
+          <img src="images/office-chair.png" alt="WorkEase Ergonomic Office Chair" class="product-img" />
+          <div class="product-body">
+            <span class="assured">ShopKart Assured</span>
+            <h3>WorkEase High-Back Ergonomic Mesh Chair</h3>
+            <p class="rating">&#9733;&#9733;&#9733;&#9733;&#9733; <span>(910)</span></p>
+            <p class="price">&#8377;6,499 <span class="old-price">&#8377;9,999</span></p>
+            <p class="delivery">3-Year Warranty Included</p>
+            <a href="#cart" class="btn btn-yellow full-btn">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMO BANNER -->
+    <section class="promo-banner">
+      <div>
+        <p class="promo-label">MEMBERSHIP EXCLUSIVE</p>
+        <h2>Join ShopKart Plus for Unlimited Free Express Delivery</h2>
+        <p>Early access to flash sales, 5% cashback, and priority support.</p>
+      </div>
+      <a href="#account" class="btn btn-orange">Try 30 Days Free</a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer" class="footer">
+    <a href="#top" class="back-top">Back to top &uarr;</a>
+
+    <div class="container footer-columns">
+      <div class="footer-col">
+        <h3>Get to Know Us</h3>
+        <ul>
+          <li><a href="#top">About ShopKart</a></li>
+          <li><a href="#top">Careers</a></li>
+          <li><a href="#top">Press Releases</a></li>
+          <li><a href="#top">Corporate Information</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Make Money with Us</h3>
+        <ul>
+          <li><a href="#top">Sell on ShopKart</a></li>
+          <li><a href="#top">Become an Affiliate</a></li>
+          <li><a href="#top">Advertise Your Products</a></li>
+          <li><a href="#top">Fulfillment Services</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Customer Policies</h3>
+        <ul>
+          <li><a href="#top">Your Account</a></li>
+          <li><a href="#top">Returns &amp; Replacements</a></li>
+          <li><a href="#top">Shipping Policies</a></li>
+          <li><a href="#top">Purchase Protection</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Connect With Us</h3>
+        <ul>
+          <li><a href="#top">Help Center</a></li>
+          <li><a href="#top">Instagram</a></li>
+          <li><a href="#top">Twitter</a></li>
+          <li><a href="#top">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-box">
+        <img src="images/logo.png" alt="ShopKart Logo" class="footer-logo" />
+        <p>&copy; 2027 ShopKart Commerce. Built with simple HTML &amp; CSS.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
